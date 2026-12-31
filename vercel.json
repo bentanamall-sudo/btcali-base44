@@ -1,5 +1,10 @@
 {
   "routes": [
+    { "src": "/call", "dest": "https://btcali-ai-dm-setter.vercel.app/call" },
+    { "src": "/call/(.*)", "dest": "https://btcali-ai-dm-setter.vercel.app/call/$1" },
+    { "src": "/_next/(.*)", "dest": "https://btcali-ai-dm-setter.vercel.app/_next/$1" },
+    { "src": "/api/book", "dest": "https://btcali-ai-dm-setter.vercel.app/api/book" },
+    { "src": "/api/book/(.*)", "dest": "https://btcali-ai-dm-setter.vercel.app/api/book/$1" },
     { "src": "/(.*)", "dest": "https://btcali-elite-form.base44.app/$1" }
   ]
 }
